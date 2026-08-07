@@ -1,6 +1,6 @@
 # Mein Erstes Projekt
 
-Diese Programm hilft dir, eine Liste von Aufgaben im Terminal zu verwalten.
+Dieses Programm hilft dir, eine Liste von Aufgaben im Terminal zu verwalten.
 
 ## Nutzung
 
